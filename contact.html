@@ -30,10 +30,14 @@
                 <p>
                     <label for="name">Full Name:</label><br>
                     <input type="text" id="name" name="name" required>
+
+                    <span id="nameError"></span>
                 </p>
                 <p>
                     <label for="email">Email Address:</label><br>
                     <input type="email" id="email" name="email" required>
+
+                    <span id="emailError"></span>
                 </p>
                 <p>
                     <label for="interest">Interest Type:</label><br>
@@ -65,11 +69,9 @@
                 </p>
                 <p>
                     <label for="message">Message:</label><br>
-                    <textarea id="message" 
-                    name="message" 
-                    rows="5" cols="40" 
-                    required>
-                    </textarea>
+                    <textarea id="message" name="message" rows="5" cols="40" required></textarea>
+
+                    <span id="messageError"></span>
                 </p>
                 <p>
                     <input type="submit" 

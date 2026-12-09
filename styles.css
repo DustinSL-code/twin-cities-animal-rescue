@@ -214,3 +214,14 @@ footer {
         padding: 2rem;
     }
 }
+
+/*Error Message Styles*/
+
+#error,
+#nameError,
+#emailError,
+#messageError {
+    color: red;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
