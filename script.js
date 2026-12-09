@@ -128,11 +128,14 @@ if (message.length < 10) {
 
 if(valid) {
 
-    const selectedInterest =
-        document.getElementById("interest").value;
+    const selectedInterest = document.getElementById("interest").value;
 
-    document.getElementById("successMessage").textContent =
-        successMessages[selectedInterest];
+    document.getElementById("successMessage").textContent = successMessages[selectedInterest];
+
+    setTimeout(function() {
+
+        form.reset();
+    }, 10000);
 }
 
 });
