@@ -67,5 +67,54 @@ function loadInterest() {
     }
 }
 
-/*===*/
+/*Form Validation*/
+
+form.addEventListener("submit", function(event) {
+
+    let valid = true;
+
+    document.getElementById("nameError").textContent = "";
+    document.getElementById("emailError").textContent = "";
+    document.getElementById("messageError").textContent = "";
+
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const message = document.getElementById("message").value.trim();
+
+/*Name Validation*/
+
+if (name.length < 2) {
+
+    document.getElementById("nameError").textContent = "Enter your First and Last name.";
+
+    valid = false;
+}
+
+/*Email Validation*/
+
+const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+if(!emailPattern.test(email)) {
+
+    document.getElementById("emailError").textContent = "Enter your email address.";
+
+    valid = false;
+}
+
+/*Message Validation*/
+
+if (message.length < 10) {
+
+    document.getElementById("messageError").textContent = "Message must be at least 10 characters.";
+
+    valid = false;
+}
+
+/*Invalid Form Submission*/
+
+if (!valid) {
+
+    event.preventDefault();
+}
+}); 
 
