@@ -37,4 +37,35 @@ function displayInterestInfo() {
 
 /*===*/
 
-interestSelect.addEventListener("change", displayInterestInfo);
+interestSelect.addEventListener("change", function() {
+
+    displayInterestInfo();
+
+    saveInterest();
+});
+
+loadInterest();
+
+/*localStorage for form data*/
+
+function saveInterest() {
+    
+    localStorage.setItem("interestType", interestSelect.value);
+}
+
+/*===*/
+
+function loadInterest() {
+
+    const saved = localStorage.getItem("interestType");
+
+    if (saved) {
+
+        interestSelect.value = saved;
+
+        displayInterestInfo();
+    }
+}
+
+/*===*/
+
