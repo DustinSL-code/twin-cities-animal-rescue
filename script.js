@@ -1,4 +1,4 @@
-/*JavaScript for contact.html*/
+/*JavaScript for contact.html form*/
 
 const interestData = [
     { 
@@ -17,3 +17,24 @@ const interestData = [
         "Learn about available pets and our adoption process."
     }
 ];
+
+/*===*/
+
+const interestSelect = document.getElementById("interest");
+const interestInfo = document.getElementById("interestInfo");
+const form = document.getElementById("form");
+
+/*===*/
+
+function displayInterestInfo() {
+
+    const selection = interestSelect.value;
+
+    const match = interestData.find(item => item.type === selection);
+
+    interestInfo.textContent = match ? match.description : "";
+}
+
+/*===*/
+
+interestSelect.addEventListener("change", displayInterestInfo);
