@@ -83,6 +83,8 @@ function loadInterest() {
 
 form.addEventListener("submit", function(event) {
 
+    event.preventDefault();
+
     let valid = true;
 
     document.getElementById("nameError").textContent = "";
