@@ -215,13 +215,31 @@ footer {
     }
 }
 
-/*Error Message Styles*/
+/* Dynamic Interest Description */
 
-#error,
+#interestInfo {
+    margin-top: 0.5rem;
+    font-style: italic;
+    color: #444444;
+}
+
+/* Error Messages */
+
 #nameError,
 #emailError,
 #messageError {
     color: red;
     font-size: 0.9rem;
     font-weight: bold;
+    display: block;
+    margin-top: 0.25rem;
+}
+
+/* Success Message */
+
+#successMessage {
+    color: #249E80;
+    font-weight: bold;
+    margin-top: 1rem;
+    text-align: center;
 }

@@ -18,6 +18,18 @@ const interestData = [
     }
 ];
 
+const successMessages = {
+
+    volunteer:
+    "Thank you for your interest in volunteering! A member of our team will contact you soon about volunteer opportunities.",
+
+    foster:
+    "Thank you for your interest in fostering! We will reach out with information about becoming a foster caregiver.",
+
+    adoption:
+    "Thank you for your interest in adoption! We will provide information about available pets and the adoption process."
+};
+
 /*===*/
 
 const interestSelect = document.getElementById("interest");
@@ -110,11 +122,15 @@ if (message.length < 10) {
     valid = false;
 }
 
-/*Invalid Form Submission*/
+/*Invalid Form Submission and Success Message*/
 
-if (!valid) {
+if(valid) {
 
-    event.preventDefault();
+    const selectedInterest =
+        document.getElementById("interest").value;
+
+    document.getElementById("successMessage").textContent =
+        successMessages[selectedInterest];
 }
-}); 
 
+});
